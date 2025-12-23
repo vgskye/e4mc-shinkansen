@@ -1,0 +1,27 @@
+{
+  "mappings": {
+      "link/e4mc/mixin/BanListCommandsMixin": {
+        "net.minecraft.server.commands.BanListCommands": "net/minecraft/server/commands/BanListCommands",
+        "register": "Lnet/minecraft/server/commands/BanListCommands;m_136543_(Lcom/mojang/brigadier/CommandDispatcher;)V"
+      },
+      "link/e4mc/mixin/BanPlayerCommandsMixin": {
+        "net.minecraft.server.commands.BanPlayerCommands": "net/minecraft/server/commands/BanPlayerCommands",
+        "register": "Lnet/minecraft/server/commands/BanPlayerCommands;m_136558_(Lcom/mojang/brigadier/CommandDispatcher;)V"
+      },
+      "link/e4mc/mixin/PardonCommandMixin": {
+        "net.minecraft.server.commands.PardonCommand": "net/minecraft/server/commands/PardonCommand",
+        "register": "Lnet/minecraft/server/commands/PardonCommand;m_138093_(Lcom/mojang/brigadier/CommandDispatcher;)V"
+      },
+      "link/e4mc/mixin/PlayerListMixin": {
+        "net.minecraft.server.players.PlayerList": "net/minecraft/server/players/PlayerList"
+      },
+      "link/e4mc/mixin/ServerConnectionListenerMixin": {
+        "net.minecraft.server.network.ServerConnectionListener": "net/minecraft/server/network/ServerConnectionListener",
+        "startTcpServerListener": "Lnet/minecraft/server/network/ServerConnectionListener;m_9711_(Ljava/net/InetAddress;I)V"
+      },
+      "link/e4mc/mixin/WhitelistCommandMixin": {
+        "net.minecraft.server.commands.WhitelistCommand": "net/minecraft/server/commands/WhitelistCommand",
+        "register": "Lnet/minecraft/server/commands/WhitelistCommand;m_139201_(Lcom/mojang/brigadier/CommandDispatcher;)V"
+      }
+    }
+}

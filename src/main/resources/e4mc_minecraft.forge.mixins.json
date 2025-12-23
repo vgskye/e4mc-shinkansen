@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "package": "link.e4mc.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "mixins": [
+    "BanListCommandsMixin",
+    "BanPlayerCommandsMixin",
+    "PardonCommandMixin",
+    "ServerConnectionListenerMixin",
+    "WhitelistCommandMixin",
+    "remap.MirrorMixin",
+    "remap.TenFootPoleMixin",
+    "remap.E4mcClientMixin",
+    "remap.QuiclimeSessionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "PlayerListMixin"
+  ],
+  "plugin": "link.e4mc.AccursedUnutterableMixinPlugin"
+}
